@@ -3,7 +3,7 @@ title: "Deploying a Hugo Site to GitHub Pages"
 date: 2026-11-30
 draft: false
 tags: ["hugo", "github-pages", "deploy"]
-categories: ["Tutorial"]
+categories: ["TUTORIAL"]
 author:
   name: "niumao"
   homepage: "https://github.com/niumao"

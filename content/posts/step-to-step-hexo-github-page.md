@@ -2,7 +2,7 @@
 title: "step to step hexo github page"
 date: 2018-04-26T22:31:15
 draft: false
-categories: ["Tutorial", "Tools"]
+categories: ["TUTORIAL", "TOOLS"]
 author:
   name: "niumao"
   homepage: "https://github.com/niumao"

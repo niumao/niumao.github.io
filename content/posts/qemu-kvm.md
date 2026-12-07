@@ -2,7 +2,7 @@
 title: "QEMU-KVM"
 date: 2018-09-14T07:16:46
 draft: false
-categories: ["Linux", "Virtualization"]
+categories: ["LINUX", "VIRTUALIZATION"]
 author:
   name: "niumao"
   homepage: "https://github.com/niumao"

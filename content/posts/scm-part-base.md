@@ -2,7 +2,7 @@
 title: "SCM-PART—BASE"
 date: 2018-09-14T07:16:46
 draft: false
-categories: ["Embedded"]
+categories: ["EMBEDDED"]
 author:
   name: "niumao"
   homepage: "https://github.com/niumao"

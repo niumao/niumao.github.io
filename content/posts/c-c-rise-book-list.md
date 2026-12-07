@@ -2,7 +2,7 @@
 title: "c/c++ rise book list"
 date: 2018-05-04T21:52:48
 draft: false
-categories: ["Programming", "C-Cpp"]
+categories: ["PROGRAMMING", "CPP"]
 author:
   name: "niumao"
   homepage: "https://github.com/niumao"

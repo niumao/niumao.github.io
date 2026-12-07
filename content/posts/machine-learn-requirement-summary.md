@@ -2,7 +2,7 @@
 title: "Machine Learn Requirement Summary"
 date: 2020-02-02T11:40:40
 draft: false
-categories: ["Machine-Learning"]
+categories: ["MACHINE-LEARNING"]
 author:
   name: "niumao"
   homepage: "https://github.com/niumao"

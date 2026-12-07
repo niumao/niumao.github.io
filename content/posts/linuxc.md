@@ -2,7 +2,7 @@
 title: "linuxc"
 date: 2018-09-03T23:38:09
 draft: false
-categories: ["Linux", "C-Cpp"]
+categories: ["LINUX", "CPP"]
 author:
   name: "niumao"
   homepage: "https://github.com/niumao"

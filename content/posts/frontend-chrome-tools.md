@@ -2,7 +2,7 @@
 title: "frontend-chrome-tools"
 date: 2018-06-24T18:25:43
 draft: false
-categories: ["Frontend", "Tools"]
+categories: ["FRONTEND", "TOOLS"]
 author:
   name: "niumao"
   homepage: "https://github.com/niumao"

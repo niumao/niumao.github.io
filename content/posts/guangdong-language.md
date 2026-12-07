@@ -2,7 +2,7 @@
 title: "GuangDong Language Learn Summary"
 date: 2020-02-02T11:40:40
 draft: false
-categories: ["Language"]
+categories: ["LANGUAGE"]
 author:
   name: "niumao"
   homepage: "https://github.com/niumao"

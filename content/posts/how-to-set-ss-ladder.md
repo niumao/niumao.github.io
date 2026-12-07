@@ -2,7 +2,7 @@
 title: "how to set ss ladder"
 date: 2018-04-28T00:02:08
 draft: false
-categories: ["Networking", "Tools"]
+categories: ["NETWORKING", "TOOLS"]
 author:
   name: "niumao"
   homepage: "https://github.com/niumao"

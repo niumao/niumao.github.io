@@ -2,7 +2,7 @@
 title: "Vim Plugin"
 date: 2020-03-14T17:16:46
 draft: false
-categories: ["Tools", "Vim"]
+categories: ["TOOLS", "VIM"]
 author:
   name: "niumao"
   homepage: "https://github.com/niumao"

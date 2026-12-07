@@ -2,7 +2,7 @@
 title: "Wifi Crack summary"
 date: 2020-02-02T11:40:40
 draft: false
-categories: ["Security", "Networking"]
+categories: ["SECURITY", "NETWORKING"]
 author:
   name: "niumao"
   homepage: "https://github.com/niumao"

@@ -2,7 +2,7 @@
 title: "install android-studio on debian xfce GUI"
 date: 2018-05-06T17:56:23
 draft: false
-categories: ["Tools", "Android"]
+categories: ["TOOLS", "ANDROID"]
 author:
   name: "niumao"
   homepage: "https://github.com/niumao"

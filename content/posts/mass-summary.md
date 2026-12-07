@@ -2,7 +2,7 @@
 title: "Mass Summary"
 date: 2020-02-02T11:40:40
 draft: false
-categories: ["Linux", "Tools"]
+categories: ["LINUX", "TOOLS"]
 author:
   name: "niumao"
   homepage: "https://github.com/niumao"

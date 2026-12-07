@@ -2,7 +2,7 @@
 title: "embedded-learn-step"
 date: 2018-08-18T18:26:49
 draft: false
-categories: ["Embedded", "Programming"]
+categories: ["EMBEDDED", "PROGRAMMING"]
 author:
   name: "niumao"
   homepage: "https://github.com/niumao"
