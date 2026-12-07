@@ -7,6 +7,32 @@ theme = 'hugo-theme-yinyang'
 headTitle = 'NNN SPACE'
 description = 'human speak mass'
 mainSections = ['posts']
+extraHead = '''
+<style>
+header {
+  width: 100%;
+  min-height: 100px;
+  background-color: #001a00;
+  font-family: "Courier New", Courier, monospace;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 12px 20px;
+}
+header .header-title,
+header .header-title a {
+  color: #33ff33;
+  font-size: 3rem;
+  line-height: 1.2;
+  margin: 0;
+}
+header .header-subtitle {
+  color: #33ff33;
+  margin-top: 4px;
+}
+</style>
+'''
 
 [[params.socials]]
 name = 'About'
