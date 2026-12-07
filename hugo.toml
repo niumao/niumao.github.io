@@ -1,3 +1,13 @@
 baseURL = 'https://niumao.github.io'
 languageCode = 'en-us'
 title = 'NNN SPACE'
+theme = 'hugo-theme-yinyang'
+
+[params]
+headTitle = 'NNN SPACE'
+description = 'human speak mass'
+mainSections = ['posts']
+
+[[params.socials]]
+name = 'About'
+link = '/about/'

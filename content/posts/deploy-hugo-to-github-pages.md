@@ -3,6 +3,10 @@ title: "Deploying a Hugo Site to GitHub Pages"
 date: 2026-11-30
 draft: false
 tags: ["hugo", "github-pages", "deploy"]
+categories: ["Tutorial"]
+author:
+  name: "niumao"
+  homepage: "https://github.com/niumao"
 ---
 
 A full path from nothing to a live site at `https://<username>.github.io`.
