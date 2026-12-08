@@ -9,7 +9,7 @@ description = 'human speak mass'
 mainSections = ['posts']
 extraHead = '''
 <style>
-header {
+.site-header header {
   width: 100%;
   min-height: 100px;
   background-color: #001a00;
@@ -20,14 +20,14 @@ header {
   box-sizing: border-box;
   padding: 12px 20px;
 }
-header .header-title,
-header .header-title a {
+.site-header header .header-title,
+.site-header header .header-title a {
   color: #33ff33;
   font-size: 3rem;
   line-height: 1.2;
   margin: 0;
 }
-header .header-subtitle {
+.site-header header .header-subtitle {
   color: #33ff33;
   margin-top: 4px;
 }
